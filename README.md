@@ -1,75 +1,58 @@
-# React + TypeScript + Vite
+# React Component Library
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+I'm building a reusable component library from scratch to improve my React and TypeScript skills. This is a personal learning project focused on understanding how components work, designing clear APIs, and building accessible user interfaces.
 
-Currently, two official plugins are available:
+## Learning Goals
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React and TypeScript
+- Reusable component architecture and composition
+- Controlled and uncontrolled components
+- Custom hooks
+- Accessibility and keyboard navigation
+- Component API design
+- Unit and integration testing
+- Performance optimization
+- Storybook
 
-## React Compiler
+## Component Roadmap
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+These are the components I plan to work through, progressing from beginner to advanced challenges. This roadmap describes the project scope, not completed features.
 
-## Expanding the ESLint configuration
+### Beginner
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- Button
+- Input
+- Checkbox
+- Switch
+- Accordion
+- Tabs
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Intermediate
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- Modal
+- Tooltip
+- Dropdown
+- Searchable Select
+- Toast notifications
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Advanced
 
-```
+- Multi-select
+- Date Picker
+- Data Table
+- Virtualized List
+- Drag-and-drop
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## Development Approach
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+For each component, I aim to:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+1. Define the requirements.
+2. Design the component API independently.
+3. Implement the functionality.
+4. Handle edge cases.
+5. Implement accessibility.
+6. Write tests.
+7. Request a code review.
 
-```
+I'm implementing these components without existing component libraries so I can learn the underlying patterns and tradeoffs. The priority is understanding, independent problem-solving, and learning from documentation and feedback.
