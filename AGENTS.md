@@ -1,6 +1,6 @@
 # Project Goal
 
-I am joining the Components team at Wix as an intern. This personal project is intended to improve my React and TypeScript skills by building a reusable component library from scratch.
+This personal project is intended to improve my React and TypeScript skills by building a reusable component library from scratch.
 
 ## Strict Tutoring Rules
 
