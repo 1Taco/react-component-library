@@ -1,0 +1,136 @@
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font: inherit;
+    border: 2px solid transparent;
+    border-radius: 0.375rem;
+    line-height: 1.5;
+    position: relative;
+}
+
+.button:focus-visible {
+    outline: 2px solid #005fcc;
+    outline-offset: 2px;
+}
+
+.medium {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+}
+
+.small {   
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+}
+
+.large {
+  padding: 0.75rem 1.5rem;
+  font-size: 1.125rem;
+}
+
+.primary {
+  background-color: #7e22ce;
+  color: #ffffff;
+}
+
+.secondary {
+  background-color: #ffffff;
+  color: #7e22ce;
+  border-color: #7e22ce;
+}
+
+.subtle {
+  background-color: #f0b5ff;
+  color: #6b21a8;
+}
+
+.primary:hover:not(:disabled) {
+  background-color: #6b21a8;
+}
+
+.primary:active:not(:disabled) {
+  background-color: #581c87;
+}
+
+.secondary:hover:not(:disabled) {
+  background-color: #f9f3ff;
+}
+
+.secondary:active:not(:disabled) {
+  background-color: #f3e8ff;
+}
+
+.subtle:hover:not(:disabled) {
+  background-color: #e0aaff;
+  color: #581c87;
+}
+
+.subtle:active:not(:disabled) {
+  background-color: #d18aff;
+  color: #581c87;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+
+.content {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+@keyframes loading-pulse {
+    0%, 100% {
+        opacity: 0.4;
+    }
+    50% {
+        opacity: 1;
+    }
+}
+
+.loader {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  visibility: hidden;
+}
+
+.loader::before {
+  content: '';
+  width: 1em;
+  height: 1em;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+}
+
+.button[aria-busy='true'] .loader {
+  visibility: visible;
+}
+
+.button[aria-busy='true'] .loader::before {
+  animation: loading-spin 0.8s linear infinite;
+}
+
+@keyframes loading-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button[aria-busy='true'] .loader::before {
+    animation: none;
+  }
+}
+
+.button[aria-busy='true'] .content {
+  visibility: hidden;
+}
